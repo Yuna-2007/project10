@@ -1,0 +1,11 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+import MarksProvider from '../../project10/src/MarksContext.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <MarksProvider>
+    <App />
+  </MarksProvider>
+)
